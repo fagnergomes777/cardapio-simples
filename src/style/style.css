@@ -1,0 +1,209 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #f0f0f0;
+    background-color: #1a1a2e;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+#card__tarefa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 700px;
+    height: 20px;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 120px;
+}
+
+input {
+    width: 550px;
+    padding: 14px 8px 14px 40px;
+    border: none;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    background-color: #0a497c;
+    color: #fff;
+}
+
+::placeholder {
+    color: #ddd;
+}
+
+.card__tarefa_btn_add {
+    width: 145px;
+    padding: 12px;
+    background-color: #0a365a;
+    font-size: 16px;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.card__tarefa_btn_add:hover {
+    background-color: #4685b8;
+}
+
+#card__tarefa_input {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+}
+
+#ul__tarefa {
+    width: 700px;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    cursor: pointer;
+    position: relative;
+    padding: 12px 8px 12px 40px;
+    margin-bottom: 10px;
+    list-style-type: none;
+    background-color: #4685b8;
+    font-size: 16px;
+    transition: 0.2s;
+    border-radius: 20px;
+}
+
+ul li.checked {
+    background-color: #495661;
+    color: #fff;
+    text-decoration: line-through;
+}
+
+.close {
+    position: absolute;
+    width: 145px;
+    text-align: center;
+    right: 0;
+    top: 0;
+    padding: 12px 5px 12px 5px;
+    background-color: #0a467c;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.close:hover {
+    background-color: #9c0000;
+    color: #fff;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+#cardapio__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #16213e;
+    padding: 32px 24px;
+    border-radius: 16px;
+    margin-top: 40px;
+    box-shadow: 0 4px 24px #0003;
+}
+
+#novo__item__form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+#novo__item__form input {
+    width: 160px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #0f3460;
+    color: #fff;
+}
+
+.btn_add_item {
+    background: #e94560;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.btn_add_item:hover {
+    background: #ff2e63;
+}
+
+#menu__acoes {
+    margin-bottom: 16px;
+    display: flex;
+    gap: 8px;
+}
+
+#menu__acoes button {
+    background: #0f3460;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#menu__acoes button:hover {
+    background: #e94560;
+}
+
+#lista__itens {
+    width: 100%;
+    max-width: 500px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#lista__itens li {
+    background: #0f3460;
+    color: #fff;
+    margin-bottom: 8px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item__info {
+    display: flex;
+    flex-direction: column;
+}
+
+.item__remove {
+    background: #e94560;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.item__remove:hover {
+    background: #ff2e63;
+}
+
+#valor__total_container {
+    margin-top: 16px;
+    font-size: 18px;
+    color: #fff;
+}
